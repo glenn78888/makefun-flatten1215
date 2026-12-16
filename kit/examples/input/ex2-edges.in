@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "us\u0065r": {
+      "name": "A\u0064a",
+      "t\u0061gs": [
+        "x",
+        "y, z"
+      ],
+      "empty": {},
+      "nothi\u006Eg": null
+    },
+    "n\u006fte": "\u0020\u0020padded  ",
+    "n": 1e+21,
+    "f": 0.000001,
+    "g": 1e-7,
+    "o\u006B": false
+  },
+  {
+    "id": 2,
+    "use\u0072.name": "dot\u0074ed\u0020\u006bey\u002c same column\u0020as us\u0065r\u002Ename",
+    "quote": "she s\u0061id \"hi\"",
+    "lin\u0065s": "\u006Fne\ntwo",
+    "cr": "a\r\u0062",
+    "tab": "a\tb",
+    "\u006C\u0069st": [],
+    "one": [
+      7
+    ],
+    "objs": [
+      {
+        "k": "v",
+        "n": null
+      },
+      [
+        true
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "Z\u0065bra": "cap\u0069tal Z \u0073orts b\u0065\u0066ore lower case",
+    "é": "\u00E9\u0020after z",
+    "😀": "astral",
+    "": "pr\u0069va\u0074e use",
+    "\u0061-b": -2.5,
+    "a": {
+      "b": "a.b"
+    },
+    "a0": "",
+    "10": 10,
+    "2": 2,
+    "say,\"h\u0069\"": "key nee\u0064s quotes"
+  },
+  {},
+  {
+    "id": 5,
+    "\u0075ser": 5,
+    "big": 9007199254740991,
+    "es\u0063": "s\u006Cash / back \\\u0020uni é",
+    "ctl": "\u0001"
+  }
+]
